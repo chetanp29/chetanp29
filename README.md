@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Chetan!
 
-### 🚀 Aspiring DevOps Engineer | Cloud Computing | Automation Enthusiast
 
-**Learn | Build | Automate | Deploy | Grow**
+                           ### 🚀 Aspiring DevOps Engineer | Cloud Computing | Automation Enthusiast
+
+                                        **Learn | Build | Automate | Deploy | Grow**
 
 I'm an IT Support professional transitioning into the DevOps and Cloud Engineering domain.
 
@@ -12,15 +12,7 @@ Currently focusing on building hands-on projects and developing real-world techn
 
 ---
 
-## 🎯 My Mission
-
-**From IT Support to DevOps Engineer**
-
-My goal is to become a skilled DevOps Engineer by continuously learning, building real-world projects, and implementing cloud-native technologies.
-
----
-
-## 🧠 Technical Skills & Tools
+                                                ## 🧠 Technical Skills & Tools
 
 ### ☁️ Cloud Platforms
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
@@ -44,7 +36,7 @@ My goal is to become a skilled DevOps Engineer by continuously learning, buildin
 
 ---
 
-## 🛠️ Hands-on Projects & Practical Learning
+                                              ## 🛠️ Hands-on Projects & Practical Learning
 
 | Project | Technologies |
 |---|---|
@@ -57,7 +49,7 @@ My goal is to become a skilled DevOps Engineer by continuously learning, buildin
 
 ---
 
-## 📚 Current Learning Journey
+                                                       ## 📚 Current Learning Journey
 
 - ☑️ Git & GitHub Fundamentals
 - ☑️ Jenkins Fundamentals
@@ -74,7 +66,7 @@ My goal is to become a skilled DevOps Engineer by continuously learning, buildin
 
 ---
 
-## 🚀 My DevOps Project Roadmap
+                                                         ## 🚀 My DevOps Project
 
 - [ ] Project 1: End-to-End CI/CD Pipeline using Jenkins and Docker
 - [ ] Project 2: Microservices Deployment on Kubernetes
@@ -85,18 +77,10 @@ My goal is to become a skilled DevOps Engineer by continuously learning, buildin
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
-
----
-
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: YOUR_LINKEDIN_PROFILE_URL
-- 🐙 GitHub: https://github.com/YOUR_GITHUB_USERNAME
+- 💼 LinkedIn: www.linkedin.com/in/chetanpadole
+- 🐙 GitHub: https://github.com/chetanp29
 
 ---
 
