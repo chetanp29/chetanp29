@@ -1,69 +1,109 @@
-# Hi, I'm Chetan 👋
+# 👋 Hi, I'm Chetan!
 
-### Aspiring DevOps Engineer | Cloud & Automation Enthusiast ☁️
+### 🚀 Aspiring DevOps Engineer | Cloud Computing | Automation Enthusiast
 
-I'm an IT Support professional transitioning into the DevOps and Cloud Engineering domain, passionate about automation, cloud infrastructure, containerization, and CI/CD pipelines.
+**Learn | Build | Automate | Deploy | Grow**
 
-Currently building hands-on experience with DevOps tools and cloud technologies.
+I'm an IT Support professional transitioning into the DevOps and Cloud Engineering domain.
 
-### 🚀 Technical Skills
+I'm passionate about Cloud Computing, DevOps automation, containerization, CI/CD pipelines, and Kubernetes orchestration.
 
-**Cloud Platforms**
-- Google Cloud Platform (GCP)
-- Google Compute Engine
-- Google Kubernetes Engine (GKE)
-- Amazon Web Services (AWS)
-- Azure
+Currently focusing on building hands-on projects and developing real-world technical skills.
 
-**Containerization & Orchestration**
-- Docker
-- Kubernetes
-- Pods, Deployments, Services
-- ConfigMaps, Secrets, Volumes
-- LoadBalancer & Horizontal Pod Autoscaling
+---
 
-**CI/CD & Automation**
-- Git
-- GitHub
-- Jenkins
-- CI/CD Pipeline Fundamentals
+## 🎯 My Mission
 
-**Operating Systems**
-- Linux
-- Windows
-- Basic Shell Commands
+**From IT Support to DevOps Engineer**
 
-**Web & Configuration**
-- Nginx
-- YAML
-- Kubernetes Manifest Files
+My goal is to become a skilled DevOps Engineer by continuously learning, building real-world projects, and implementing cloud-native technologies.
 
-### 🛠️ Hands-on Projects
+---
+
+## 🧠 Technical Skills & Tools
+
+### ☁️ Cloud Platforms
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+### 🐳 Containerization & Orchestration
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+### ⚙️ CI/CD & Version Control
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+### 💻 Operating Systems & Configuration
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+
+---
+
+## 🛠️ Hands-on Projects & Practical Learning
 
 | Project | Technologies |
 |---|---|
-| Nginx on Docker | Docker, Nginx |
+| Docker Nginx Container Deployment | Docker, Nginx |
+| Docker Image Creation & Optimization | Dockerfile, Docker Hub |
 | Jenkins on Kubernetes | Jenkins, Kubernetes |
 | Kubernetes LoadBalancer & HPA | Kubernetes, Nginx |
 | Microservices Deployment on GKE | GCP, GKE, YAML |
-| Git & Jenkins CI/CD Practice | Git, GitHub, Jenkins |
+| Kubernetes Secrets & Volumes | Kubernetes |
 
-*Project links will be added as I publish the corresponding repositories.*
+---
 
-### 📚 Currently Learning
-- Advanced Kubernetes
-- DevOps CI/CD Automation
-- Google Cloud Platform
-- Infrastructure as Code
-- Monitoring & Logging
+## 📚 Current Learning Journey
 
-### 🎯 Career Goal
+- ☑️ Git & GitHub Fundamentals
+- ☑️ Jenkins Fundamentals
+- ☑️ Docker Fundamentals
+- ☑️ Dockerfile & Image Optimization
+- ☑️ Kubernetes Architecture & Pods
+- ☑️ Kubernetes Deployments & Services
+- ☑️ Kubernetes LoadBalancer & HPA
+- ☑️ GKE Hands-on Deployment
+- 🔄 Advanced Kubernetes
+- 🔄 CI/CD Pipeline Automation
+- 🔄 Terraform & Infrastructure as Code
+- 🔄 Monitoring with Prometheus & Grafana
 
-To become a skilled DevOps Engineer by continuously learning, building real-world projects, and improving my cloud automation skills.
+---
 
-### 🤝 Connect With Me
+## 🚀 My DevOps Project Roadmap
 
-- LinkedIn: www.linkedin.com/in/chetanpadole 
+- [ ] Project 1: End-to-End CI/CD Pipeline using Jenkins and Docker
+- [ ] Project 2: Microservices Deployment on Kubernetes
+- [ ] Project 3: Kubernetes Deployment on Google Cloud GKE
+- [ ] Project 4: Infrastructure Automation using Terraform
+- [ ] Project 5: Monitoring using Prometheus and Grafana
+- [ ] Project 6: Complete DevOps Automation Project
 
+---
 
-**Learning | Building | Automating | Growing 🚀**
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: YOUR_LINKEDIN_PROFILE_URL
+- 🐙 GitHub: https://github.com/YOUR_GITHUB_USERNAME
+
+---
+
+### 💡 My Philosophy
+
+**"Learning by doing is the best way to become an expert."**
+
+🌱 Learning Every Day | 🛠️ Building Projects | 🚀 Growing in DevOps
+
+**Thanks for visiting my GitHub profile!**
