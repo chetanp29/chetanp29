@@ -1,75 +1,104 @@
+::: {align="center"}
+# 👋 Hi, I'm Chetan
 
+### Aspiring DevOps Engineer \| Cloud \| Containers \| CI/CD
 
-                           ### 🚀 Aspiring DevOps Engineer | Cloud Computing | Automation Enthusiast
+**Learn • Build • Automate • Deploy • Grow**
 
-                                        **Learn | Build | Automate | Deploy | Grow**
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
+[![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](https://www.jenkins.io/)
+[![Google
+Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
+:::🚀 About Me
+I'm an IT support professional transitioning into DevOps and Cloud
+Engineering. I enjoy learning by doing and building practical skills
+in containerization, orchestration, CI/CD, and cloud platforms.
+- 🔭 Focus: DevOps, cloud infrastructure, and automation
+- 🌱 Currently learning: Kubernetes, GKE, CI/CD, and infrastructure
+  automation
+- 🧪 Learning through hands-on labs and documented projects
+- 🎯 Goal: grow into a DevOps Engineer role
+🧰 Technology Stack
+  Area                                Tools and technologies
+  Cloud                               Google Cloud Platform (GCP)
 
-I'm an IT Support professional transitioning into the DevOps and Cloud Engineering domain.
+  Containers                          Docker, Nginx
 
-I'm passionate about Cloud Computing, DevOps automation, containerization, CI/CD pipelines, and Kubernetes orchestration.
+  Orchestration                       Kubernetes, Google Kubernetes
+Engine (GKE)
 
-Currently focusing on building hands-on projects and developing real-world technical skills.
+  CI/CD & Version Control             Jenkins, Git, GitHub
 
----
+  Configuration                       YAML, Kubernetes manifests
 
-                                                ## 🧠 Technical Skills & Tools
+  Operating Systems                   Linux, Windows
+IT Support Foundation               Windows troubleshooting, Active
+Directory, hardware and software
+support
+This list reflects technologies studied or practised; hands-on
+experience is continuously developing.
 
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+🛠️ Hands-on Labs & Project Ideas
+Create a repository for each lab and replace the repository links once
+published.
+  Lab / project           What to document        Suggested repository
+  Docker + Nginx          Dockerfile, image       docker-nginx-lab
+build, container run,
+and port mapping        
 
----
+  Docker image            Dockerfile              docker-image-optimization
+optimization            improvements,
+image-size comparison,
+Docker Hub workflow     
 
-                                              ## 🛠️ Hands-on Projects & Practical Learning
+  Jenkins on Kubernetes   Manifests, Jenkins      jenkins-on-kubernetes
+deployment, and service
+exposure                
 
-| Project | Technologies |
-|---|---|
-| Docker Nginx Container Deployment | Docker, Nginx |
-| Docker Image Creation & Optimization | Dockerfile, Docker Hub |
-| Jenkins on Kubernetes | Jenkins, Kubernetes |
-| Kubernetes LoadBalancer & HPA | Kubernetes, Nginx |
-| Microservices Deployment on GKE | GCP, GKE, YAML |
-| Kubernetes Secrets & Volumes | Kubernetes |
+  Kubernetes              Nginx deployment,       kubernetes-loadbalancer-hpa
+LoadBalancer + HPA      LoadBalancer service,
+resource requests,
+autoscaling test        
 
----
+  GKE microservices       Cluster setup,          gke-microservices-lab
+deployment              application manifests,
+deployment steps,
+screenshots             
+Kubernetes              YAML manifests,         kubernetes-manifests-lab
+configuration           ConfigMaps, Secrets,
+troubleshooting notes
+Repository documentation checklist
+- [ ] Explain the problem and objective
+- [ ] Add an architecture diagram
+- [ ] Include commands and configuration files
+- [ ] Add screenshots of your own implementation
+- [ ] Document issues and solutions
+- [ ] Never commit passwords, tokens, private keys, or service-account
+  credentials
+📚 Learning Roadmap
+- [x] Git and GitHub fundamentals
+- [x] Jenkins fundamentals
+- [x] Docker fundamentals, containers, Nginx, and port mapping
+- [x] Dockerfiles, image creation, and image optimization fundamentals
+- [x] Kubernetes architecture, clusters, and Pods
+- [x] Kubernetes Deployments, Services, and YAML manifests
+- [x] Kubernetes Volumes and Jenkins deployment labs
+- [x] GKE deployment and microservices concepts
+- [x] Kubernetes LoadBalancer and Horizontal Pod Autoscaling labs
+- [ ] Build and publish an end-to-end CI/CD project
+- [ ] Infrastructure as Code with Terraform
+- [ ] Configuration management with Ansible
+- [ ] Monitoring with Prometheus and Grafana
+- [ ] Helm-based Kubernetes deployment
+📈 GitHub Activity
+Replace YOUR_GITHUB_USERNAME with your GitHub username.
 
-                                                       ## 📚 Current Learning Journey
+🤝 Connect With Me
+- GitHub: https://github.com/chetanp29
+- LinkedIn: www.linkedin.com/in/chetanpadole
+::: {align="center"}
+### 💡 Learn continuously. Build practically. Improve every day.
 
-- ☑️ Git & GitHub Fundamentals
-- ☑️ Jenkins Fundamentals
-- ☑️ Docker Fundamentals
-- ☑️ Dockerfile & Image Optimization
-- ☑️ Kubernetes Architecture & Pods
-- ☑️ Kubernetes Deployments & Services
-- ☑️ Kubernetes LoadBalancer & HPA
-- ☑️ GKE Hands-on Deployment
-- 🔄 Advanced Kubernetes
-- 🔄 CI/CD Pipeline Automation
-- 🔄 Terraform & Infrastructure as Code
-- 🔄 Monitoring with Prometheus & Grafana
-
----
-
-                                                         ## 🚀 My DevOps Project
-
-- [ ] Project 1: End-to-End CI/CD Pipeline using Jenkins and Docker
-- [ ] Project 2: Microservices Deployment on Kubernetes
-- [ ] Project 3: Kubernetes Deployment on Google Cloud GKE
-- [ ] Project 4: Infrastructure Automation using Terraform
-- [ ] Project 5: Monitoring using Prometheus and Grafana
-- [ ] Project 6: Complete DevOps Automation Project
-
----
-
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: www.linkedin.com/in/chetanpadole
-- 🐙 GitHub: https://github.com/chetanp29
-
----
-
-### 💡 My Philosophy
-
-**"Learning by doing is the best way to become an expert."**
-
-🌱 Learning Every Day | 🛠️ Building Projects | 🚀 Growing in DevOps
-
-**Thanks for visiting my GitHub profile!**
+**Thanks for visiting my profile!** 🚀
+:::
