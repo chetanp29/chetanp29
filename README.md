@@ -1,4 +1,4 @@
-![logo](https://github.com/chetanp29/chetanp29/blob/main/Github%20Banner.png)
+![logo](https://github.com/chetanp29/chetanp29/blob/main/Github%20banner.png)
 
 
 # 💫 About Me: 
